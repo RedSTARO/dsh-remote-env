@@ -1,0 +1,11 @@
+{
+  "name": "dsh-remote-env-workspace",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node scripts/check.mjs",
+    "test": "node --test --test-concurrency=1 tests/*.test.mjs"
+  },
+  "engines": { "node": ">=22" }
+}

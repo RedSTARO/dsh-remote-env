@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Remote code preview",
+    "description": "Reads linked UTF-8 source files from the session’s SSH or WSL workspace in the built-in sidebar."
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "远程代码预览",
+    "description": "在原生侧栏读取对话链接指向的 SSH 或 WSL 工作区 UTF-8 源文件。"
+  }
+}

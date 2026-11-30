@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Remote environments",
+    "description": "Add SSH or WSL folders to the workspace list and preview linked source files in the sidebar. Remote tools follow the current conversation’s permissions."
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "name": "@local/dsh-remote-env",
+  "version": "0.5.0",
+  "private": true,
+  "type": "module",
+  "description": "Work in SSH and WSL directories from DeepSeek Harness",
+  "license": "MIT",
+  "engines": { "dsh": ">=0.2.2-rc.5 <0.3.0-0" },
+  "exports": {
+    ".": "./index.js",
+    "./cwd-fs": "./cwd-fs.js",
+    "./preview-native": "./preview-native.js",
+    "./preview": "./preview.js",
+    "./remote-skills": "./remote-skills.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./cwd-fs/locale/*.json": "./locale/cwd-fs/*.json",
+    "./cwd-fs/icon": "./icon.svg",
+    "./preview-native/locale/*.json": "./locale/preview-native/*.json",
+    "./preview-native/icon": "./icon.svg",
+    "./preview/locale/*.json": "./locale/preview/*.json",
+    "./preview/icon": "./icon.svg"
+  },
+  "files": ["index.js", "agent.js", "cwd-fs.js", "preview-native.js", "preview.js", "remote-skills.js", "client.js", "cordis.patch.yml", "lib/*.js", "lib/*.py", "locale/**/*.json", "icon.svg", "LICENSE"],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-settings", "@deepseek-ai/dsh-client-ui-workspace", "@deepseek-ai/dsh-client-ui-conversation", "@deepseek-ai/dsh-client-ui-context-menu", "@deepseek-ai/dsh-api-remote-access", "@deepseek-ai/dsh-client-locale"]
+    }
+  }
+}

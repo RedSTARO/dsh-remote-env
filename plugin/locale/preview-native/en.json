@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Local workspace file bridge",
+    "description": "Keeps local file previews on Harness’s built-in filesystem."
+  }
+}
