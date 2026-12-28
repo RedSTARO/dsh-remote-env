@@ -1,5 +1,10 @@
 # DSH 远程工作区 / Remote environments
 
+> [!WARNING]
+> **已弃用（Deprecated）**：本插件已从 [DSH 插件清单](https://github.com/RedSTARO/dsh-manifest) 移除，不再维护。仓库仅保留源码和历史记录，不建议新安装。下方说明仅供旧版本参考。
+>
+> This plugin is no longer maintained or included in the DSH plugin manifest. The repository and instructions below are retained for historical reference only.
+
 在 DeepSeek Harness（DSH）里，把 **SSH 主机上的 Linux 目录**或 **WSL 发行版里的目录**添加为工作区。远程会话的文件读写、搜索、Bash 和专用终端都在所选环境执行，没有挂载、镜像或同步步骤。
 
 ## 安装
